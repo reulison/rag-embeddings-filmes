@@ -204,6 +204,8 @@ Abra:
 http://127.0.0.1:8000/dashboard
 ```
 
+![Dashboard](src/dashboard.png)
+
 O dashboard permite:
 
 - inserir a query
