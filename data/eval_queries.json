@@ -1,0 +1,23 @@
+[
+  {
+    "query": "Quero ficção científica com viagem no tempo e mistério",
+    "relevant_titles": ["Dark", "Interestelar", "A Origem"]
+  },
+  {
+    "query": "Uma série de drama criminal com protagonista anti-herói",
+    "relevant_titles": ["Breaking Bad", "Better Call Saul", "Round 6"]
+  },
+  {
+    "query": "Recomende algo leve e engraçado para assistir depois do trabalho",
+    "relevant_titles": ["The Office", "Ted Lasso", "The Bear"]
+  },
+  {
+    "query": "Quero uma distopia tecnológica com crítica social",
+    "relevant_titles": ["Black Mirror", "Matrix", "Blade Runner 2049"]
+  },
+  {
+    "query": "Busco fantasia e aventura com personagens em jornadas",
+    "relevant_titles": ["The Witcher", "Duna", "Stranger Things"]
+  }
+]
+

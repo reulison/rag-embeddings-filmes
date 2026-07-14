@@ -1,0 +1,13 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+psycopg[binary]==3.2.9
+pgvector==0.3.6
+sentence-transformers==5.0.0
+numpy==2.2.6
+pydantic-settings==2.10.1
+python-dotenv==1.1.1
+requests==2.32.5
+tqdm==4.67.1
+scikit-learn==1.7.0
+pytest==8.4.1
+tqdm==4.68.4
